@@ -28,13 +28,7 @@
     .phone-frame { max-height: 100vh; }
   }
 
-  /* --- Screen 1: Business Chat --- */
-  .screen { position: absolute; top: 0; left: 0; width: 100%; height: 100%; transition: transform 0.3s ease; }
-  .screen-1 { z-index: 1; }
-  .screen-2 { z-index: 2; transform: translateX(100%); }
-  .screen-2.active { transform: translateX(0); }
-
-  /* Header bar */
+  /* Header */
   .header {
     display: flex;
     align-items: center;
@@ -43,61 +37,24 @@
     border-bottom: 1px solid #e4e6eb;
     height: 56px;
   }
-  .header .back-btn {
+  .back-btn {
     background: none;
     border: none;
-    font-size: 22px;
+    font-size: 24px;
     color: #0866ff;
     cursor: pointer;
-    padding: 4px 8px 4px 0;
+    padding: 4px 12px 4px 0;
     line-height: 1;
   }
-  .header .header-avatar {
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    background: #000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-right: 8px;
-    flex-shrink: 0;
-  }
-  .header .header-avatar span {
-    color: #fff;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-  }
-  .header .header-info { display: flex; flex-direction: column; }
-  .header .header-name {
-    font-size: 15px;
+  .header-name {
+    font-size: 16px;
     font-weight: 600;
-    display: flex;
-    align-items: center;
-    gap: 4px;
-  }
-  .header .header-sub { font-size: 12px; color: #65676b; }
-  .verified {
-    display: inline-flex;
-    width: 14px;
-    height: 14px;
-    background: #0866ff;
-    border-radius: 50%;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-  .verified::after {
-    content: '';
-    width: 6px;
-    height: 3px;
-    border-left: 1.5px solid #fff;
-    border-bottom: 1.5px solid #fff;
-    transform: rotate(-45deg) translateY(-0.5px);
+    color: #050505;
+    flex: 1;
+    text-align: center;
+    margin-right: 24px;
   }
   .header-dots {
-    margin-left: auto;
     background: none;
     border: none;
     font-size: 20px;
@@ -106,112 +63,11 @@
     padding: 4px;
   }
 
-  /* Business chat content */
-  .biz-chat-body {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding-top: 48px;
+  /* Post body */
+  .post-body {
     height: calc(100% - 56px - 52px);
     overflow-y: auto;
-  }
-  .biz-avatar {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
-    background: #000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 12px;
-  }
-  .biz-avatar span {
-    color: #fff;
-    font-size: 28px;
-    font-weight: 700;
-    letter-spacing: 1px;
-  }
-  .biz-name {
-    font-size: 18px;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    margin-bottom: 4px;
-  }
-  .biz-name .verified { width: 16px; height: 16px; }
-  .biz-name .verified::after { width: 7px; height: 3.5px; }
-  .biz-followers { font-size: 14px; color: #65676b; margin-bottom: 2px; }
-  .biz-category { font-size: 14px; color: #65676b; margin-bottom: 16px; }
-  .biz-actions { display: flex; gap: 24px; margin-bottom: 24px; }
-  .biz-action-btn {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 6px;
-    background: none;
-    border: none;
-    cursor: pointer;
-  }
-  .biz-action-icon {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    border: 1.5px solid #ccc;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
-  }
-  .biz-action-label { font-size: 13px; color: #050505; }
-
-  /* Bottom input bar */
-  .input-bar {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    display: flex;
-    align-items: center;
-    padding: 8px 12px;
-    border-top: 1px solid #e4e6eb;
     background: #fff;
-    height: 52px;
-    gap: 8px;
-  }
-  .input-icon {
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #0866ff;
-    font-size: 18px;
-    flex-shrink: 0;
-    background: none;
-    border: none;
-    cursor: pointer;
-  }
-  .input-field {
-    flex: 1;
-    height: 36px;
-    border-radius: 18px;
-    border: 1px solid #ccc;
-    padding: 0 16px;
-    font-size: 15px;
-    display: flex;
-    align-items: center;
-    color: #8a8d91;
-  }
-  .input-send { color: #0866ff; }
-
-  /* --- Screen 2: Post with comments + bottom sheet --- */
-  .post-body {
-    height: calc(100% - 56px);
-    overflow-y: auto;
-    background: #fff;
-    padding-bottom: 80px;
   }
 
   /* Post card */
@@ -221,14 +77,9 @@
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background: #e4e6eb;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 14px;
-    flex-shrink: 0;
     overflow: hidden;
     position: relative;
+    flex-shrink: 0;
   }
   .post-group-avatar::before {
     content: '';
@@ -264,9 +115,8 @@
     cursor: pointer;
     font-weight: 600;
   }
-  .post-action svg { width: 18px; height: 18px; fill: #65676b; }
 
-  /* Comments section */
+  /* Comments */
   .comments-section { padding: 8px 16px; }
   .comments-header {
     font-size: 14px;
@@ -277,18 +127,13 @@
     gap: 4px;
     cursor: pointer;
   }
-  .comments-header::after { content: '\25BC'; font-size: 10px; }
+  .comments-header::after { content: '\25BE'; font-size: 12px; }
 
-  .comment {
-    display: flex;
-    gap: 8px;
-    padding: 8px 0;
-  }
+  .comment { display: flex; gap: 8px; padding: 6px 0; }
   .comment-avatar {
     width: 32px;
     height: 32px;
     border-radius: 50%;
-    background: #e4e6eb;
     flex-shrink: 0;
     overflow: hidden;
     position: relative;
@@ -301,14 +146,6 @@
     background: linear-gradient(135deg, #667eea, #764ba2);
     border-radius: 50%;
   }
-  .comment-avatar.av2::before {
-    content: '';
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(135deg, #f093fb, #f5576c);
-    border-radius: 50%;
-  }
   .comment-avatar.av3::before {
     content: '';
     position: absolute;
@@ -317,6 +154,7 @@
     background: #b0b3b8;
     border-radius: 50%;
   }
+  .comment-content { display: flex; flex-direction: column; }
   .comment-bubble {
     background: #f0f2f5;
     border-radius: 18px;
@@ -328,24 +166,20 @@
   .comment-meta {
     display: flex;
     gap: 12px;
-    padding: 4px 0 0 44px;
+    padding: 4px 0 0 0;
     font-size: 12px;
     color: #65676b;
     font-weight: 600;
   }
-  .comment-content { display: flex; flex-direction: column; }
 
-  /* Declined comment */
-  .declined-comment .comment-bubble { background: #f0f2f5; }
   .declined-label {
     display: flex;
     gap: 12px;
-    padding: 4px 0 0 44px;
+    padding: 4px 0 0 0;
     font-size: 12px;
     color: #65676b;
   }
-  .declined-label span:first-child { color: #65676b; }
-  .declined-label .view-feedback {
+  .view-feedback {
     color: #050505;
     font-weight: 600;
     cursor: pointer;
@@ -355,7 +189,52 @@
     padding: 0;
   }
 
-  /* Bottom sheet overlay */
+  /* Comment input bar */
+  .comment-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    border-top: 1px solid #e4e6eb;
+    background: #fff;
+    height: 52px;
+    gap: 8px;
+  }
+  .comment-user-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    flex-shrink: 0;
+  }
+  .comment-input {
+    flex: 1;
+    height: 36px;
+    border-radius: 18px;
+    border: 1px solid #ccc;
+    padding: 0 16px;
+    font-size: 15px;
+    background: #fff;
+    outline: none;
+    color: #050505;
+  }
+  .comment-input::placeholder { color: #8a8d91; }
+  .comment-send {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .comment-send svg { fill: #0866ff; }
+  .comment-send.disabled svg { fill: #bec3c9; }
+
+  /* Overlay */
   .overlay {
     position: absolute;
     top: 0;
@@ -368,10 +247,7 @@
     pointer-events: none;
     transition: opacity 0.3s ease;
   }
-  .overlay.active {
-    opacity: 1;
-    pointer-events: auto;
-  }
+  .overlay.active { opacity: 1; pointer-events: auto; }
 
   /* Bottom sheet */
   .bottom-sheet {
@@ -384,7 +260,7 @@
     z-index: 11;
     transform: translateY(100%);
     transition: transform 0.3s ease;
-    padding: 0 16px 24px;
+    padding: 0 16px 34px;
   }
   .bottom-sheet.active { transform: translateY(0); }
 
@@ -400,7 +276,6 @@
     background: #dadde1;
     border-radius: 2px;
   }
-
   .sheet-title {
     font-size: 17px;
     font-weight: 700;
@@ -408,7 +283,6 @@
     padding: 8px 0 16px;
     color: #050505;
   }
-
   .sheet-explanation {
     display: flex;
     align-items: flex-start;
@@ -426,11 +300,6 @@
     align-items: center;
     justify-content: center;
   }
-  .sheet-icon svg {
-    width: 20px;
-    height: 20px;
-  }
-
   .admin-feedback-label {
     font-size: 14px;
     font-weight: 700;
@@ -446,7 +315,6 @@
     color: #050505;
     line-height: 1.4;
   }
-
   .ok-btn {
     width: 100%;
     padding: 10px;
@@ -460,7 +328,6 @@
     margin-bottom: 12px;
   }
   .ok-btn:active { background: #d8dadf; }
-
   .sheet-footer {
     font-size: 13px;
     color: #65676b;
@@ -472,210 +339,172 @@
     text-decoration: none;
     font-weight: 600;
   }
-
-  /* SVG icons inline */
-  .icon-camera::before { content: '\1F4F7'; }
-  .icon-photo::before { content: '\1F5BC'; }
-  .icon-mic::before { content: '\1F3A4'; }
-  .icon-emoji::before { content: '\1F60A'; }
 </style>
 </head>
 <body>
 
 <div class="phone-frame" role="application" aria-label="AX Label UXR Prototype - OK Scenario">
 
-  <!-- Screen 1: Business Chat -->
-  <div class="screen screen-1" id="screen1" role="main" aria-label="Business chat screen">
-    <div class="header">
-      <button class="back-btn" aria-label="Back">&lsaquo;</button>
-      <div class="header-avatar" aria-hidden="true"><span>navan</span></div>
-      <div class="header-info">
-        <div class="header-name">Navan <span class="verified" aria-label="Verified"></span></div>
-        <div class="header-sub">Business chat</div>
+  <div class="header">
+    <button class="back-btn" aria-label="Back">&lsaquo;</button>
+    <div class="header-name">Chelsea's Post</div>
+    <button class="header-dots" aria-label="More options">&hellip;</button>
+  </div>
+
+  <div class="post-body">
+    <div class="post-card">
+      <div class="post-header">
+        <div class="post-group-avatar" aria-hidden="true"></div>
+        <div class="post-author-info">
+          <div class="post-group-name">A group where we do not post pictures of cute puppies?</div>
+          <div class="post-author-line">Chelsea Zeng &middot; August 11 &middot; &#127760;</div>
+        </div>
       </div>
+      <div class="post-text">test</div>
     </div>
 
-    <div class="biz-chat-body">
-      <div class="biz-avatar" aria-hidden="true"><span>navan</span></div>
-      <div class="biz-name">Navan <span class="verified" aria-label="Verified"></span></div>
-      <div class="biz-followers">119K people follow this</div>
-      <div class="biz-category">Travel Company</div>
-      <div class="biz-actions">
-        <button class="biz-action-btn" aria-label="Follow Page">
-          <div class="biz-action-icon">+</div>
-          <div class="biz-action-label">Follow Page</div>
-        </button>
-        <button class="biz-action-btn" aria-label="Info" onclick="goToScreen2()">
-          <div class="biz-action-icon">i</div>
-          <div class="biz-action-label">Info</div>
-        </button>
-      </div>
+    <div class="post-actions">
+      <button class="post-action" aria-label="Like">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="#65676b"><path d="M2 21h2V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l1-4.6.1-.3c0-.4-.2-.8-.4-1.1L13.2 1 6.6 7.6c-.4.4-.6.9-.6 1.4v10c0 1.1.9 2 2 2h9c.8 0 1.5-.5 1.8-1.2l3-7c.1-.2.1-.5.1-.8v-2z"/></svg>
+        Like
+      </button>
+      <button class="post-action" aria-label="Comment">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="#65676b"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10z"/></svg>
+        Comment
+      </button>
+      <button class="post-action" aria-label="Share">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="#65676b"><path d="M18 16c-.8 0-1.4.3-2 .8l-7.1-4.2c.1-.2.1-.4.1-.6s0-.4-.1-.6L16 7.2c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .2 0 .4.1.6L8 9.8C7.5 9.3 6.8 9 6 9c-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7.1 4.2c-.1.2-.1.4-.1.6 0 1.6 1.3 2.9 2.9 2.9s2.9-1.3 2.9-2.9-1.2-3-2.8-3z"/></svg>
+        Share
+      </button>
     </div>
 
-    <div class="input-bar">
-      <button class="input-icon" aria-label="Camera">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="#0866ff"><circle cx="12" cy="12" r="3.5"/><path d="M20 5h-2.6l-1.7-2.3C15.4 2.3 15 2 14.4 2H9.6c-.6 0-1 .3-1.3.7L6.6 5H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm-8 13c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z"/></svg>
-      </button>
-      <button class="input-icon" aria-label="Photo">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="#0866ff"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM5 19l3.5-4.5 2.5 3 3.5-4.5 4.5 6H5z"/></svg>
-      </button>
-      <button class="input-icon" aria-label="Voice message">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="#0866ff"><path d="M12 14c1.7 0 3-1.3 3-3V5c0-1.7-1.3-3-3-3S9 3.3 9 5v6c0 1.7 1.3 3 3 3zm5-3c0 2.8-2.2 5-5 5s-5-2.2-5-5H5c0 3.5 2.7 6.4 6 6.9V21h2v-3.1c3.3-.5 6-3.4 6-6.9h-2z"/></svg>
-      </button>
-      <div class="input-field" role="textbox" aria-label="Message" tabindex="0">Aa</div>
-      <button class="input-icon" aria-label="Emoji">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="#0866ff"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8zm3.5-9c.8 0 1.5-.7 1.5-1.5S16.3 8 15.5 8 14 8.7 14 9.5s.7 1.5 1.5 1.5zm-7 0c.8 0 1.5-.7 1.5-1.5S9.3 8 8.5 8 7 8.7 7 9.5 7.7 11 8.5 11zm3.5 6.5c2.3 0 4.3-1.5 5.1-3.5H6.9c.8 2 2.8 3.5 5.1 3.5z"/></svg>
-      </button>
-      <button class="input-icon input-send" aria-label="Send">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="#0866ff"><path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg>
-      </button>
+    <div class="comments-section">
+      <div class="comments-header">All Comments</div>
+
+      <div class="comment">
+        <div class="comment-avatar av1" aria-hidden="true"></div>
+        <div class="comment-content">
+          <div class="comment-bubble">
+            <div class="comment-name">Chenyan Geng</div>
+            <div class="comment-text">longggggggggg commenttttttt</div>
+          </div>
+          <div class="comment-meta">
+            <span>4w</span><span>Like</span><span>Reply</span><span>Share</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="comment">
+        <div class="comment-avatar av1" aria-hidden="true"></div>
+        <div class="comment-content">
+          <div class="comment-bubble">
+            <div class="comment-name">Chenyan Geng</div>
+            <div class="comment-text">longgggggg commmmmmmmmm</div>
+          </div>
+          <div class="comment-meta">
+            <span>4w</span><span>Like</span><span>Reply</span><span>Share</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="comment">
+        <div class="comment-avatar av3" aria-hidden="true"></div>
+        <div class="comment-content">
+          <div class="comment-bubble">
+            <div class="comment-name">Petta &#9996; &middot; 5d</div>
+            <div class="comment-text">decline see new feedback</div>
+          </div>
+          <div class="declined-label">
+            <span>Declined</span>
+            <button class="view-feedback" onclick="openSheet()" aria-label="View Feedback">View Feedback</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="comment">
+        <div class="comment-avatar av3" aria-hidden="true"></div>
+        <div class="comment-content">
+          <div class="comment-bubble">
+            <div class="comment-name">Petta &#9996; &middot; 1d</div>
+            <div class="comment-text">another test comment</div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- Screen 2: Post with comments + bottom sheet -->
-  <div class="screen screen-2" id="screen2" aria-label="Post screen">
-    <div class="header">
-      <button class="back-btn" aria-label="Back" onclick="goToScreen1()">&lsaquo;</button>
-      <div class="header-info">
-        <div class="header-name">Chelsea's Post</div>
-      </div>
-      <button class="header-dots" aria-label="More options">&hellip;</button>
+  <!-- Comment input -->
+  <div class="comment-bar">
+    <div class="comment-user-avatar" aria-hidden="true"></div>
+    <input
+      class="comment-input"
+      type="text"
+      placeholder="Write a comment..."
+      aria-label="Write a comment"
+      id="commentInput"
+    >
+    <button class="comment-send disabled" id="sendBtn" aria-label="Send comment" onclick="submitComment()">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg>
+    </button>
+  </div>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay" onclick="closeSheet()" aria-hidden="true"></div>
+
+  <!-- Bottom Sheet -->
+  <div class="bottom-sheet" id="bottomSheet" role="dialog" aria-label="Comment declined explanation" aria-modal="true">
+    <div class="grabber-area" onclick="closeSheet()" role="button" aria-label="Close">
+      <div class="grabber"></div>
     </div>
 
-    <div class="post-body">
-      <div class="post-card">
-        <div class="post-header">
-          <div class="post-group-avatar" aria-hidden="true"></div>
-          <div class="post-author-info">
-            <div class="post-group-name">A group where we do not post pictures of cute puppies?</div>
-            <div class="post-author-line">Chelsea Zeng &middot; August 11 &middot; &#127760;</div>
-          </div>
-        </div>
-        <div class="post-text">test</div>
+    <div class="sheet-title">Why was my comment declined?</div>
+
+    <div class="sheet-explanation">
+      <div class="sheet-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="#050505"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg>
       </div>
-
-      <div class="post-actions">
-        <button class="post-action" aria-label="Like">
-          <svg viewBox="0 0 24 24"><path d="M2 21h2V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l1-4.6.1-.3c0-.4-.2-.8-.4-1.1L13.2 1 6.6 7.6c-.4.4-.6.9-.6 1.4v10c0 1.1.9 2 2 2h9c.8 0 1.5-.5 1.8-1.2l3-7c.1-.2.1-.5.1-.8v-2z"/></svg>
-          Like
-        </button>
-        <button class="post-action" aria-label="Comment">
-          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10z"/></svg>
-          Comment
-        </button>
-        <button class="post-action" aria-label="Share">
-          <svg viewBox="0 0 24 24"><path d="M18 16c-.8 0-1.4.3-2 .8l-7.1-4.2c.1-.2.1-.4.1-.6s0-.4-.1-.6L16 7.2c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .2 0 .4.1.6L8 9.8C7.5 9.3 6.8 9 6 9c-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7.1 4.2c-.1.2-.1.4-.1.6 0 1.6 1.3 2.9 2.9 2.9s2.9-1.3 2.9-2.9-1.2-3-2.8-3z"/></svg>
-          Share
-        </button>
-      </div>
-
-      <div class="comments-section">
-        <div class="comments-header">All Comments</div>
-
-        <!-- Comment 1 -->
-        <div class="comment">
-          <div class="comment-avatar av1" aria-hidden="true"></div>
-          <div class="comment-content">
-            <div class="comment-bubble">
-              <div class="comment-name">Chenyan Geng</div>
-              <div class="comment-text">longggggggggg commenttttttt</div>
-            </div>
-            <div class="comment-meta">
-              <span>4w</span><span>Like</span><span>Reply</span><span>Share</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Comment 2 -->
-        <div class="comment">
-          <div class="comment-avatar av1" aria-hidden="true"></div>
-          <div class="comment-content">
-            <div class="comment-bubble">
-              <div class="comment-name">Chenyan Geng</div>
-              <div class="comment-text">longgggggg commmmmmmmmm</div>
-            </div>
-            <div class="comment-meta">
-              <span>4w</span><span>Like</span><span>Reply</span><span>Share</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Declined comment -->
-        <div class="comment declined-comment">
-          <div class="comment-avatar av3" aria-hidden="true"></div>
-          <div class="comment-content">
-            <div class="comment-bubble">
-              <div class="comment-name">Petta &#9996; &middot; 5d</div>
-              <div class="comment-text">decline see new feedback</div>
-            </div>
-            <div class="declined-label">
-              <span>Declined</span>
-              <button class="view-feedback" onclick="openSheet()" aria-label="View Feedback">View Feedback</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Another declined comment -->
-        <div class="comment declined-comment">
-          <div class="comment-avatar av3" aria-hidden="true"></div>
-          <div class="comment-content">
-            <div class="comment-bubble">
-              <div class="comment-name">Petta &#9996; &middot; 1d</div>
-              <div class="comment-text">another test comment</div>
-            </div>
-          </div>
-        </div>
-      </div>
+      <div>Your comment was automatically declined based on criteria admins added to this group.</div>
     </div>
 
-    <!-- Overlay -->
-    <div class="overlay" id="overlay" onclick="closeSheet()" aria-hidden="true"></div>
+    <div class="admin-feedback-label">Admin feedback</div>
+    <div class="admin-feedback-box">
+      "We require all the members to have a profile picture to protect the group."
+    </div>
 
-    <!-- Bottom Sheet -->
-    <div class="bottom-sheet" id="bottomSheet" role="dialog" aria-label="Comment declined explanation" aria-modal="true">
-      <div class="grabber-area" onclick="closeSheet()" role="button" aria-label="Close">
-        <div class="grabber"></div>
-      </div>
+    <button class="ok-btn" onclick="closeSheet()" aria-label="OK">OK</button>
 
-      <div class="sheet-title">Why was my comment declined?</div>
-
-      <div class="sheet-explanation">
-        <div class="sheet-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="#050505"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg>
-        </div>
-        <div>Your comment was automatically declined based on criteria admins added to this group.</div>
-      </div>
-
-      <div class="admin-feedback-label">Admin feedback</div>
-      <div class="admin-feedback-box">
-        "We require all the members to have a profile picture to protect the group."
-      </div>
-
-      <button class="ok-btn" onclick="closeSheet()" aria-label="OK">OK</button>
-
-      <div class="sheet-footer">
-        Admins create their own rules to help keep the group safe. <a href="#" onclick="event.preventDefault()">Review group rules.</a>
-      </div>
+    <div class="sheet-footer">
+      Admins create their own rules to help keep the group safe. <a href="#" onclick="event.preventDefault()">Review group rules.</a>
     </div>
   </div>
+
 </div>
 
 <script>
-  function goToScreen2() {
-    document.getElementById('screen2').classList.add('active');
-    document.getElementById('screen2').focus();
+  var commentInput = document.getElementById('commentInput');
+  var sendBtn = document.getElementById('sendBtn');
+
+  commentInput.addEventListener('input', function() {
+    sendBtn.classList.toggle('disabled', this.value.trim().length === 0);
+  });
+
+  function submitComment() {
+    if (commentInput.value.trim().length > 0) {
+      openSheet();
+    }
   }
 
-  function goToScreen1() {
-    document.getElementById('screen2').classList.remove('active');
-    closeSheet();
-  }
+  commentInput.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter' && this.value.trim().length > 0) {
+      e.preventDefault();
+      openSheet();
+    }
+  });
 
   function openSheet() {
     document.getElementById('bottomSheet').classList.add('active');
     document.getElementById('overlay').classList.add('active');
     document.getElementById('overlay').setAttribute('aria-hidden', 'false');
-    // Focus the sheet for screen readers
     document.getElementById('bottomSheet').focus();
   }
 
@@ -683,13 +512,12 @@
     document.getElementById('bottomSheet').classList.remove('active');
     document.getElementById('overlay').classList.remove('active');
     document.getElementById('overlay').setAttribute('aria-hidden', 'true');
+    commentInput.value = '';
+    sendBtn.classList.add('disabled');
   }
 
-  // Allow Escape key to close sheet
   document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') {
-      closeSheet();
-    }
+    if (e.key === 'Escape') closeSheet();
   });
 </script>
 
